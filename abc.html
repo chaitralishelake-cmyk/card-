@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Website</title>
+<link rel="stylesheet" href="abc.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('about')">About</button>
+  <button onclick="showPage('records')">Records</button>
+  <button onclick="showPage('login')">Login</button>
+  <button onclick="showPage('newrecord')">New Record</button>
+</nav>
+
+
+<div id="home" class="page">
+  <h2>Home Page</h2>
+  <img src="https://images.pexels.com/photos/1335077/pexels-photo-1335077.jpeg" alt="Car1">
+  <img src="https://images.pexels.com/photos/170811/pexels-photo-170811.jpeg" alt="Car2">
+  <img src="https://images.pexels.com/photos/210019/pexels-photo-210019.jpeg" alt="Car3">
+</div>
+
+
+<div id="about" class="page">
+  <h2>About</h2>
+  <p>This is a simple demo website.</p>
+</div>
+
+
+<div id="records" class="page">
+  <h2>Saved Records</h2>
+  <table>
+    <thead><tr><th>Name</th><th>Model</th><th>Milage</th><th>Price</th></tr></thead>
+    <tbody id="recordList"></tbody>
+  </table>
+  <button onclick="RemoveRecord()">Remove</button>
+   
+</div>
+
+
+<div id="login" class="page">
+  <h2>Login</h2>
+  <p>Login section (for future use)</p>
+</div>
+
+
+<div id="newrecord" class="page">
+  <h2>Add New Record</h2>
+  <input type="text" id="name" placeholder="Enter Name"><br>
+  <input type="text" id="model" placeholder="Enter Model"><br>
+  <input type="text" id="milage" placeholder="Enter Milage"><br>
+  <input type="text" id="price" placeholder="Enter Price"><br>
+  <button onclick="saveRecord()">Submit</button>
+</div>
+
+
+<script src="abc.js"></script>
+</body>
+</html>
